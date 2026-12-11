@@ -15,7 +15,7 @@
        nobody. Delete this comment if you would rather not be counted; the card is
        identical without it, and I will only be a little sad about it :( -->
   <title id="titleId">Luca Laudiero&#39;s GitHub stats</title>
-  <desc id="descId">Total Commits: 1142, Commits (2026): 528, Total PRs: 956, PR Merge Rate: 92.1%, PRs Reviewed: 768, Total Issues: 18, Total Stars Earned: 37. Contributions: 2969</desc>
+  <desc id="descId">Total Commits: 1148, Commits (2026): 534, Total PRs: 961, PR Merge Rate: 92.2%, PRs Reviewed: 778, Total Issues: 18, Total Stars Earned: 37. Contributions: 2988</desc>
   <style>
     :root {
       --bg: #ffffff;
@@ -48,28 +48,28 @@
   <rect x="0.5" y="0.5" rx="6" width="503" height="356" stroke="var(--border)" fill="var(--bg)"/>
   <g transform="translate(22, 22)">
       <g class="stagger" style="animation-delay: 200ms" transform="translate(0, 0)">
-        <text class="figure" x="0" y="30">1142</text>
+        <text class="figure" x="0" y="30">1148</text>
         <svg class="icon" viewBox="0 0 16 16" width="12" height="12" x="0" y="37.67"><path fill-rule="evenodd" d="M1.643 3.143L.427 1.927A.25.25 0 000 2.104V5.75c0 .138.112.25.25.25h3.646a.25.25 0 00.177-.427L2.715 4.215a6.5 6.5 0 11-1.18 4.458.75.75 0 10-1.493.154 8.001 8.001 0 101.6-5.684zM7.75 4a.75.75 0 01.75.75v2.992l2.028.812a.75.75 0 01-.557 1.392l-2.5-1A.75.75 0 017 8.25v-3.5A.75.75 0 017.75 4z"/></svg>
         <text class="caption" x="17" y="47">TOTAL COMMITS</text>
       </g>
       <g class="stagger" style="animation-delay: 290ms" transform="translate(156, 0)">
-        <text class="figure" x="0" y="30">528</text>
+        <text class="figure" x="0" y="30">534</text>
         <svg class="icon" viewBox="0 0 16 16" width="12" height="12" x="0" y="37.67"><path fill-rule="evenodd" d="M1.643 3.143L.427 1.927A.25.25 0 000 2.104V5.75c0 .138.112.25.25.25h3.646a.25.25 0 00.177-.427L2.715 4.215a6.5 6.5 0 11-1.18 4.458.75.75 0 10-1.493.154 8.001 8.001 0 101.6-5.684zM7.75 4a.75.75 0 01.75.75v2.992l2.028.812a.75.75 0 01-.557 1.392l-2.5-1A.75.75 0 017 8.25v-3.5A.75.75 0 017.75 4z"/></svg>
         <text class="caption" x="17" y="47">COMMITS</text>
         <text class="qualifier" x="17" y="58">2026</text>
       </g>
       <g class="stagger" style="animation-delay: 380ms" transform="translate(312, 0)">
-        <text class="figure" x="0" y="30">956</text>
+        <text class="figure" x="0" y="30">961</text>
         <svg class="icon" viewBox="0 0 16 16" width="12" height="12" x="0" y="37.67"><path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/></svg>
         <text class="caption" x="17" y="47">TOTAL PRS</text>
       </g>
       <g class="stagger" style="animation-delay: 470ms" transform="translate(0, 83)">
-        <text class="figure" x="0" y="30">92.1%</text>
+        <text class="figure" x="0" y="30">92.2%</text>
         <svg class="icon" viewBox="0 0 16 16" width="12" height="12" x="0" y="37.67"><path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/></svg>
         <text class="caption" x="17" y="47">PR MERGE RATE</text>
       </g>
       <g class="stagger" style="animation-delay: 560ms" transform="translate(156, 83)">
-        <text class="figure" x="0" y="30">768</text>
+        <text class="figure" x="0" y="30">778</text>
         <svg class="icon" viewBox="0 0 16 16" width="12" height="12" x="0" y="37.67"><path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/></svg>
         <text class="caption" x="17" y="47">PRS REVIEWED</text>
       </g>
@@ -84,11 +84,11 @@
         <text class="caption" x="17" y="47">TOTAL STARS EARNED</text>
       </g>
       <g class="spark" transform="translate(0, 243)">
-        <path class="spark-area" d="M0.0 51.8 L7.0 52.0 L13.9 52.0 L20.9 52.0 L27.9 52.0 L34.8 52.0 L41.8 52.0 L48.8 52.0 L55.8 52.0 L62.7 52.0 L69.7 52.0 L76.7 52.0 L83.6 52.0 L90.6 52.0 L97.6 52.0 L104.5 52.0 L111.5 52.0 L118.5 52.0 L125.5 52.0 L132.4 44.9 L139.4 52.0 L146.4 52.0 L153.3 52.0 L160.3 52.0 L167.3 52.0 L174.2 52.0 L181.2 52.0 L188.2 52.0 L195.2 52.0 L202.1 52.0 L209.1 52.0 L216.1 52.0 L223.0 52.0 L230.0 52.0 L237.0 52.0 L243.9 52.0 L250.9 52.0 L257.9 52.0 L264.8 51.4 L271.8 52.0 L278.8 51.8 L285.8 34.9 L292.7 33.7 L299.7 38.5 L306.7 0.0 L313.6 24.4 L320.6 42.9 L327.6 28.6 L334.5 41.9 L341.5 31.6 L348.5 42.3 L355.5 32.2 L362.4 29.2 L369.4 32.2 L376.4 39.5 L383.3 41.5 L390.3 33.9 L397.3 18.3 L404.2 19.3 L411.2 30.2 L418.2 24.6 L425.2 17.5 L432.1 20.4 L439.1 31.4 L446.1 22.8 L453.0 16.9 L460.0 32.7 L460.0 52 L0 52 Z"/>
-        <path class="spark-line" d="M0.0 51.8 L7.0 52.0 L13.9 52.0 L20.9 52.0 L27.9 52.0 L34.8 52.0 L41.8 52.0 L48.8 52.0 L55.8 52.0 L62.7 52.0 L69.7 52.0 L76.7 52.0 L83.6 52.0 L90.6 52.0 L97.6 52.0 L104.5 52.0 L111.5 52.0 L118.5 52.0 L125.5 52.0 L132.4 44.9 L139.4 52.0 L146.4 52.0 L153.3 52.0 L160.3 52.0 L167.3 52.0 L174.2 52.0 L181.2 52.0 L188.2 52.0 L195.2 52.0 L202.1 52.0 L209.1 52.0 L216.1 52.0 L223.0 52.0 L230.0 52.0 L237.0 52.0 L243.9 52.0 L250.9 52.0 L257.9 52.0 L264.8 51.4 L271.8 52.0 L278.8 51.8 L285.8 34.9 L292.7 33.7 L299.7 38.5 L306.7 0.0 L313.6 24.4 L320.6 42.9 L327.6 28.6 L334.5 41.9 L341.5 31.6 L348.5 42.3 L355.5 32.2 L362.4 29.2 L369.4 32.2 L376.4 39.5 L383.3 41.5 L390.3 33.9 L397.3 18.3 L404.2 19.3 L411.2 30.2 L418.2 24.6 L425.2 17.5 L432.1 20.4 L439.1 31.4 L446.1 22.8 L453.0 16.9 L460.0 32.7"/>
+        <path class="spark-area" d="M0.0 51.8 L7.0 52.0 L13.9 52.0 L20.9 52.0 L27.9 52.0 L34.8 52.0 L41.8 52.0 L48.8 52.0 L55.8 52.0 L62.7 52.0 L69.7 52.0 L76.7 52.0 L83.6 52.0 L90.6 52.0 L97.6 52.0 L104.5 52.0 L111.5 52.0 L118.5 52.0 L125.5 52.0 L132.4 44.9 L139.4 52.0 L146.4 52.0 L153.3 52.0 L160.3 52.0 L167.3 52.0 L174.2 52.0 L181.2 52.0 L188.2 52.0 L195.2 52.0 L202.1 52.0 L209.1 52.0 L216.1 52.0 L223.0 52.0 L230.0 52.0 L237.0 52.0 L243.9 52.0 L250.9 52.0 L257.9 52.0 L264.8 51.4 L271.8 52.0 L278.8 51.8 L285.8 34.9 L292.7 33.7 L299.7 38.5 L306.7 0.0 L313.6 24.4 L320.6 42.9 L327.6 28.6 L334.5 41.9 L341.5 31.6 L348.5 42.3 L355.5 32.2 L362.4 29.2 L369.4 32.2 L376.4 39.5 L383.3 41.5 L390.3 33.9 L397.3 18.3 L404.2 19.3 L411.2 30.2 L418.2 24.6 L425.2 17.5 L432.1 20.4 L439.1 31.4 L446.1 22.8 L453.0 16.9 L460.0 28.8 L460.0 52 L0 52 Z"/>
+        <path class="spark-line" d="M0.0 51.8 L7.0 52.0 L13.9 52.0 L20.9 52.0 L27.9 52.0 L34.8 52.0 L41.8 52.0 L48.8 52.0 L55.8 52.0 L62.7 52.0 L69.7 52.0 L76.7 52.0 L83.6 52.0 L90.6 52.0 L97.6 52.0 L104.5 52.0 L111.5 52.0 L118.5 52.0 L125.5 52.0 L132.4 44.9 L139.4 52.0 L146.4 52.0 L153.3 52.0 L160.3 52.0 L167.3 52.0 L174.2 52.0 L181.2 52.0 L188.2 52.0 L195.2 52.0 L202.1 52.0 L209.1 52.0 L216.1 52.0 L223.0 52.0 L230.0 52.0 L237.0 52.0 L243.9 52.0 L250.9 52.0 L257.9 52.0 L264.8 51.4 L271.8 52.0 L278.8 51.8 L285.8 34.9 L292.7 33.7 L299.7 38.5 L306.7 0.0 L313.6 24.4 L320.6 42.9 L327.6 28.6 L334.5 41.9 L341.5 31.6 L348.5 42.3 L355.5 32.2 L362.4 29.2 L369.4 32.2 L376.4 39.5 L383.3 41.5 L390.3 33.9 L397.3 18.3 L404.2 19.3 L411.2 30.2 L418.2 24.6 L425.2 17.5 L432.1 20.4 L439.1 31.4 L446.1 22.8 L453.0 16.9 L460.0 28.8"/>
         <g transform="translate(0, 68)">
           <text class="caption" x="0" y="0">2021</text>
-          <text class="caption" x="230" y="0" text-anchor="middle">2969 CONTRIBUTIONS</text>
+          <text class="caption" x="230" y="0" text-anchor="middle">2988 CONTRIBUTIONS</text>
           <text class="caption" x="460" y="0" text-anchor="end">2026</text>
         </g>
       </g>
